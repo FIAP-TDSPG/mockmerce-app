@@ -1,0 +1,17 @@
+node_modules/
+.expo/
+dist/
+web-build/
+
+# A API key do grupo NAO vai para o repositorio.
+.env
+.env.local
+
+# Cada grupo baixa o SEU, do proprio projeto Firebase. Nao e segredo (ele vai
+# dentro do APK), mas e especifico de um projeto: versionar o de alguem faz
+# o app dos outros pedir token ao Firebase errado.
+google-services.json
+GoogleService-Info.plist
+
+*.log
+.DS_Store
